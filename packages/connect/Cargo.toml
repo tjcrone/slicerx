@@ -37,7 +37,7 @@ rumqttc = { version = "=0.25.1", default-features = false, features = ["use-rust
 rustls = { version = "=0.23.46", default-features = false, features = ["ring", "std", "tls12"] }
 # Remote tunnels (src/tunnel.rs) are public hosts, checked against the system's trust store.
 rustls-platform-verifier = "=0.7.1"
-serde = { version = "=1.0.229", features = ["derive"] }
+serde = { version = "=1.0.230", features = ["derive"] }
 sha1 = "=0.11.0"
 sha2 = "=0.11.0"
 # Discovery sockets that share a port with Bambu Studio, and pick the interface multicast leaves on.
